@@ -1,0 +1,1310 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مطعم اليمن السعيد | أول مطعم يمني في تونس — حي الواحات، العوينة</title>
+<meta name="description" content="مطعم اليمن السعيد، أول مطعم يمني في تونس العاصمة. مندي، سلتة، فحسة، مشاوي، وأكثر من 170 طبقاً يمنياً أصيلاً. اطلب الآن عبر واتساب — حي الواحات، العوينة.">
+<meta name="theme-color" content="#1B1410">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 140'%3E%3Crect width='120' height='140' fill='%231B1410'/%3E%3Cpath d='M60 80L20 80 22.4 66.3 29.4 54.3 40 45.4 53.1 40.6 60 40 66.9 40.6 80 45.4 90.6 54.3 97.6 66.3 100 80Z' fill='%23CFA135'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@300;400;500;700;800&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+
+<style>
+/* ============ TOKENS ============ */
+:root{
+  --charcoal:#16100C;
+  --charcoal-2:#221710;
+  --charcoal-3:#2C1F16;
+  --cream:#FBF3E3;
+  --cream-2:#F1E3C2;
+  --ink:#281A10;
+  --maroon:#8A1538;
+  --maroon-dark:#5E0C26;
+  --ruby:#B5203F;
+  --gold:#D4AF37;
+  --gold-light:#F2D27E;
+  --emerald:#11875A;
+  --sapphire:#1B4F95;
+  --amber:#E0902B;
+  --whatsapp:#22C35E;
+  --font-display:'Aref Ruqaa', serif;
+  --font-body:'Tajawal', sans-serif;
+  --shadow-lg:0 25px 60px -20px rgba(0,0,0,.55);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:var(--font-body);
+  background:var(--cream);
+  color:var(--ink);
+  line-height:1.75;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+button{font-family:inherit;cursor:pointer;border:none;background:none;}
+.container{max-width:1180px;margin:0 auto;padding:0 24px;}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease, transform .8s ease;}
+.reveal.in-view{opacity:1;transform:translateY(0);}
+.dish-grid .dish-card:nth-child(1).reveal{transition-delay:0s;}
+.dish-grid .dish-card:nth-child(2).reveal{transition-delay:.08s;}
+.dish-grid .dish-card:nth-child(3).reveal{transition-delay:.16s;}
+.dish-grid .dish-card:nth-child(4).reveal{transition-delay:.24s;}
+.dish-grid .dish-card:nth-child(5).reveal{transition-delay:.32s;}
+.dish-grid .dish-card:nth-child(6).reveal{transition-delay:.4s;}
+.gallery-grid .g-item:nth-child(1).reveal{transition-delay:0s;}
+.gallery-grid .g-item:nth-child(2).reveal{transition-delay:.07s;}
+.gallery-grid .g-item:nth-child(3).reveal{transition-delay:.14s;}
+.gallery-grid .g-item:nth-child(4).reveal{transition-delay:.21s;}
+.gallery-grid .g-item:nth-child(5).reveal{transition-delay:.28s;}
+.gallery-grid .g-item:nth-child(6).reveal{transition-delay:.35s;}
+.badge-row .badge-pill:nth-child(1).reveal{transition-delay:0s;}
+.badge-row .badge-pill:nth-child(2).reveal{transition-delay:.1s;}
+.badge-row .badge-pill:nth-child(3).reveal{transition-delay:.2s;}
+.brand-mark-float{display:inline-block;animation:markFloat 4s ease-in-out infinite;}
+@keyframes markFloat{0%,100%{transform:translateY(0) rotate(0deg);}50%{transform:translateY(-4px) rotate(2deg);}}
+@media (prefers-reduced-motion:reduce){.brand-mark-float{animation:none;}}
+.btn,.cat-order-btn,.nav-cta,.fab-top{transition:transform .3s cubic-bezier(.34,1.56,.64,1), box-shadow .3s ease, background .25s ease, color .25s ease;}
+.btn:hover,.cat-order-btn:hover,.nav-cta:hover{transform:translateY(-4px) scale(1.04);}
+.btn:active,.cat-order-btn:active,.nav-cta:active{transform:translateY(-1px) scale(.98);}
+.social-row a{transition:transform .3s cubic-bezier(.34,1.56,.64,1), background .25s ease, color .25s ease;}
+.social-row a:hover{transform:translateY(-4px) rotate(8deg);}
+.g-item{transition:transform .4s ease;}
+.g-item:hover{transform:translateY(-6px);}
+.menu-stat b{transition:transform .3s ease;}
+.menu-stat:hover b{transform:scale(1.12);}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  .reveal{opacity:1;transform:none;}
+}
+.text-cream{color:var(--cream);}
+.eyebrow{
+  font-family:var(--font-body);font-weight:700;letter-spacing:.04em;
+  color:var(--maroon);font-size:.95rem;margin-bottom:10px;
+  display:flex;align-items:center;gap:10px;
+}
+.eyebrow.on-dark{color:var(--gold-light);}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--gold);display:inline-block;}
+h1,h2,h3{font-family:var(--font-display);font-weight:700;line-height:1.25;}
+.section-title{font-size:clamp(1.8rem,3.4vw,2.7rem);margin-bottom:18px;}
+.section-title em{color:var(--maroon);font-style:normal;}
+.text-cream em{color:var(--gold-light);font-style:normal;}
+.section-padding{padding:96px 0;}
+.bg-charcoal{background:var(--charcoal);}
+.bg-maroon{background:var(--maroon);}
+.lede{max-width:620px;font-size:1.05rem;color:#4a3a2c;}
+.bg-charcoal .lede,.bg-maroon .lede{color:#e9ddc4;}
+
+/* ============ QAMARIYA ICON BASE ============ */
+.q-icon{width:1em;height:1em;display:inline-block;vertical-align:middle;}
+
+/* ============ HEADER ============ */
+header{position:fixed;top:0;left:0;right:0;z-index:1000;padding:20px 0;transition:.35s ease;}
+header.scrolled{padding:10px 0;background:rgba(27,20,16,.92);backdrop-filter:blur(10px);box-shadow:0 8px 30px -10px rgba(0,0,0,.5);}
+.nav-row{display:flex;align-items:center;justify-content:space-between;}
+.brand{display:flex;align-items:center;gap:10px;}
+.brand svg{width:38px;height:44px;}
+.brand-text{font-family:var(--font-display);font-size:1.5rem;color:var(--cream);}
+.brand-text em{color:var(--gold);font-style:normal;}
+.nav-links{display:flex;align-items:center;gap:34px;}
+.nav-links a{color:var(--cream-2);font-weight:500;font-size:.98rem;position:relative;padding:4px 0;transition:.25s;}
+.nav-links a:hover{color:var(--gold-light);}
+.nav-cta{background:var(--maroon);color:var(--cream)!important;padding:11px 22px;border-radius:30px;font-weight:700;display:flex;align-items:center;gap:8px;transition:.25s;}
+.nav-cta:hover{background:var(--gold);color:var(--charcoal)!important;}
+.nav-toggle{display:none;flex-direction:column;gap:5px;width:30px;}
+.nav-toggle span{height:2px;background:var(--cream);border-radius:2px;}
+
+@media (max-width:880px){
+  .nav-toggle{display:flex;}
+  .nav-links{
+    position:fixed;inset-inline-end:0;top:0;height:100vh;width:min(78vw,320px);
+    background:var(--charcoal-2);flex-direction:column;justify-content:center;
+    gap:28px;transform:translateX(100%);transition:transform .4s ease;
+    box-shadow:-20px 0 50px rgba(0,0,0,.4);
+  }
+  html[dir="rtl"] .nav-links{transform:translateX(-100%);}
+  .nav-links.open{transform:translateX(0);}
+  .nav-cta{margin-top:10px;}
+}
+
+/* ============ HERO ============ */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center;filter:saturate(1.05);}
+.hero-veil{position:absolute;inset:0;background:linear-gradient(180deg, rgba(15,10,8,.78), rgba(15,10,8,.55) 40%, rgba(15,10,8,.92));}
+.hero-glow{position:absolute;top:8%;left:50%;transform:translateX(-50%);width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle, rgba(207,161,53,.28), transparent 65%);filter:blur(6px);
+  animation:glowPulse 6s ease-in-out infinite;}
+@keyframes glowPulse{0%,100%{opacity:.6;transform:translateX(-50%) scale(1);}50%{opacity:1;transform:translateX(-50%) scale(1.08);}}
+.hero-content{position:relative;z-index:2;padding:0 20px;}
+.hero-mark{width:118px;height:138px;margin:0 auto 18px;transition:transform .25s ease-out;}
+.hero-mark .wedge{transition:opacity .6s;}
+.hero-mark .wedge{animation:wedgeShimmer 5s ease-in-out infinite;}
+.hero-mark .wedge:nth-child(odd){animation-delay:.4s;}
+@keyframes wedgeShimmer{0%,100%{opacity:.85;}50%{opacity:1;filter:brightness(1.35);}}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(207,161,53,.15);border:1px solid rgba(207,161,53,.5);
+  color:var(--gold-light);padding:7px 18px;border-radius:30px;font-size:.85rem;font-weight:700;margin-bottom:22px;}
+.hero h1{font-size:clamp(2.6rem,7vw,5rem);color:var(--cream);margin-bottom:6px;}
+.hero h1 em{color:var(--gold);font-style:normal;}
+.hero-tagline{color:var(--cream-2);font-size:1.15rem;max-width:520px;margin:0 auto 10px;}
+.hero-location{color:var(--gold-light);font-weight:700;font-size:.95rem;margin-bottom:36px;display:flex;align-items:center;justify-content:center;gap:8px;}
+.hero-actions{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 30px;border-radius:32px;font-weight:700;font-size:1rem;transition:.25s ease;}
+.btn-wa{background:var(--whatsapp);color:#0c2515;}
+.btn-wa:hover{transform:translateY(-3px);box-shadow:0 14px 28px -10px rgba(34,195,94,.55);}
+.btn-outline{border:1.5px solid var(--cream-2);color:var(--cream);}
+.btn-outline:hover{background:var(--cream);color:var(--charcoal);}
+.btn-gold{background:var(--gold);color:var(--charcoal);}
+.btn-gold:hover{background:var(--gold-light);transform:translateY(-3px);}
+.scroll-cue{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);color:var(--cream-2);z-index:2;
+  animation:bounce 2.4s ease-in-out infinite;}
+@keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0);}50%{transform:translateX(-50%) translateY(8px);}}
+
+/* ============ FRIEZE DIVIDER ============ */
+.frieze{display:flex;overflow:hidden;height:34px;background:var(--charcoal);border-top:3px solid var(--gold);}
+.frieze span{flex:1;height:30px;border-radius:50% 50% 0 0/70% 70% 0 0;margin-top:4px;min-width:14px;}
+.frieze.on-cream{background:var(--cream);border-top-color:var(--maroon);}
+
+/* ============ ABOUT ============ */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
+.about-frame{position:relative;border-radius:14px 14px 90px 90px/14px 14px 140px 140px;overflow:hidden;border:6px solid var(--cream);
+  box-shadow:var(--shadow-lg);}
+.about-frame img{height:480px;object-fit:cover;width:100%;}
+.about-frame::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 3px var(--gold);}
+.badge-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px;}
+.badge-pill{display:flex;align-items:center;gap:10px;background:var(--cream-2);border:1px solid #ddc89a;
+  padding:10px 18px;border-radius:30px;font-weight:700;font-size:.92rem;color:var(--maroon);}
+.badge-pill .q-icon{color:var(--gold);width:20px;height:20px;}
+@media (max-width:880px){.about-grid{grid-template-columns:1fr;gap:36px;}.about-frame img{height:340px;}}
+
+/* ============ FEATURED DISHES ============ */
+.dish-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:50px;}
+.dish-card{position:relative;perspective:800px;}
+.dish-frame{position:relative;border-radius:50% 50% 10px 10px/60% 60% 10px 10px;overflow:hidden;height:300px;
+  border:4px solid var(--gold);box-shadow:0 18px 40px -16px rgba(0,0,0,.6);
+  transition:transform .5s cubic-bezier(.34,1.56,.64,1), box-shadow .5s ease, border-color .5s ease;
+  animation:dishFloat 5.5s ease-in-out infinite;
+  will-change:transform;}
+.dish-card:nth-child(2) .dish-frame{animation-delay:.5s;}
+.dish-card:nth-child(3) .dish-frame{animation-delay:1s;}
+.dish-card:nth-child(4) .dish-frame{animation-delay:1.5s;}
+.dish-card:nth-child(5) .dish-frame{animation-delay:2s;}
+.dish-card:nth-child(6) .dish-frame{animation-delay:2.5s;}
+@keyframes dishFloat{0%,100%{transform:translateY(0) rotate(0deg);}50%{transform:translateY(-7px) rotate(-1deg);}}
+.dish-card:hover .dish-frame{animation-play-state:paused;transform:translateY(-14px) scale(1.05) rotate(-2.5deg);
+  border-color:var(--gold-light);box-shadow:0 30px 55px -16px rgba(212,175,55,.55), 0 0 0 6px rgba(212,175,55,.18);}
+.dish-frame img{height:100%;width:100%;object-fit:cover;object-position:center;transition:transform .6s ease;}
+.dish-card:hover .dish-frame img{transform:scale(1.16) rotate(1deg);}
+.dish-frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, transparent 55%, rgba(0,0,0,.78));}
+.dish-name{position:absolute;bottom:18px;inset-inline:0;text-align:center;color:var(--cream);font-family:var(--font-display);
+  font-size:1.3rem;z-index:2;transition:.4s ease;}
+.dish-card:hover .dish-name{color:var(--gold-light);transform:scale(1.08);}
+@media (prefers-reduced-motion:reduce){.dish-frame{animation:none;}}
+@media (max-width:980px){.dish-grid{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:600px){.dish-grid{grid-template-columns:1fr;}}
+
+/* ============ MENU ============ */
+.menu-intro{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px;margin-bottom:10px;}
+.menu-stats{display:flex;gap:26px;}
+.menu-stat{text-align:center;}
+.menu-stat b{display:block;font-family:var(--font-display);font-size:1.8rem;color:var(--maroon);}
+.menu-stat span{font-size:.8rem;color:#6b5847;}
+.menu-list{margin-top:36px;display:flex;flex-direction:column;gap:14px;}
+details.cat{background:var(--cream-2);border:1px solid #e3d2a2;border-radius:16px;overflow:hidden;transition:.3s;}
+details.cat[open]{background:#fffaf0;box-shadow:0 14px 34px -16px rgba(122,18,40,.25);}
+.cat summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:16px;padding:18px 22px;font-weight:700;}
+.cat summary::-webkit-details-marker{display:none;}
+.cat-icon-wrap{width:42px;height:42px;border-radius:50%;background:var(--charcoal);display:flex;align-items:center;
+  justify-content:center;flex-shrink:0;}
+.cat-icon-wrap .q-icon{width:22px;height:22px;}
+.cat-title{flex:1;font-size:1.08rem;color:var(--ink);}
+.cat-count{font-size:.78rem;font-weight:700;background:var(--maroon);color:var(--cream);padding:4px 12px;border-radius:20px;}
+.chevron{width:16px;height:16px;border-inset:0;transition:transform .3s;flex-shrink:0;}
+.chevron svg{stroke:var(--maroon);}
+details.cat[open] .chevron{transform:rotate(180deg);}
+.cat-body{padding:0 22px 26px;}
+.cat-items{display:grid;grid-template-columns:repeat(2,1fr);gap:6px 30px;padding:6px 0 18px;border-top:1px dashed #d8c08a;margin-top:4px;}
+.cat-items li{padding:7px 0;font-size:.96rem;color:#3a2c1f;display:flex;align-items:center;gap:9px;}
+.cat-items li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);flex-shrink:0;}
+@media (max-width:620px){.cat-items{grid-template-columns:1fr;}}
+.cat-order-btn{display:inline-flex;align-items:center;gap:8px;background:var(--whatsapp);color:#0c2515;
+  padding:9px 18px;border-radius:24px;font-weight:700;font-size:.86rem;margin-top:8px;transition:.25s;}
+.cat-order-btn:hover{transform:translateY(-2px);}
+
+/* ============ GALLERY ============ */
+.gallery-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:44px;}
+.g-item{position:relative;border-radius:60px 60px 8px 8px/90px 90px 8px 8px;overflow:hidden;border:3px solid var(--gold);}
+.g-item img{height:230px;width:100%;object-fit:cover;object-position:center;transition:transform .5s;}
+.g-item:hover img{transform:scale(1.1);}
+.g1{grid-column:span 2;}
+.g2{grid-column:span 2;}
+.g3{grid-column:span 2;}
+.g4{grid-column:span 3;}
+.g5{grid-column:span 3;}
+@media (max-width:880px){.gallery-grid{grid-template-columns:repeat(2,1fr);}.g1,.g2,.g3,.g4,.g5,.g6{grid-column:span 1;}}
+
+/* ============ VISIT / CONTACT ============ */
+.visit-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:50px;align-items:start;}
+.info-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:30px;backdrop-filter:blur(4px);}
+.info-row{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.14);}
+.info-row:last-child{border-bottom:none;}
+.info-row .q-icon{width:26px;height:26px;color:var(--gold-light);flex-shrink:0;margin-top:2px;}
+.info-row h3{font-size:1rem;color:var(--gold-light);margin-bottom:4px;font-family:var(--font-body);font-weight:700;}
+.info-row p{color:var(--cream-2);font-size:.95rem;}
+.map-frame{border-radius:18px;overflow:hidden;border:4px solid var(--gold);box-shadow:var(--shadow-lg);height:100%;min-height:380px;}
+.map-frame iframe{width:100%;height:100%;min-height:380px;border:0;}
+.visit-cta{margin-top:26px;text-align:center;background:var(--gold);border-radius:18px;padding:26px;}
+.visit-cta p{color:var(--charcoal);font-weight:700;margin-bottom:14px;}
+@media (max-width:920px){.visit-grid{grid-template-columns:1fr;}}
+
+/* ============ FOOTER ============ */
+footer{background:#120D0A;padding:70px 0 24px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:50px;}
+.footer-tagline{color:#a89378;margin:16px 0 22px;max-width:300px;}
+.footer-heading{color:var(--gold-light);font-size:1.05rem;margin-bottom:18px;font-family:var(--font-body);}
+.footer-links li{margin-bottom:10px;}
+.footer-links a{color:#c9bba2;transition:.2s;}
+.footer-links a:hover{color:var(--gold-light);}
+.social-row{display:flex;gap:12px;margin-top:18px;}
+.social-row a{width:38px;height:38px;border-radius:50%;border:1px solid #483a2b;display:flex;align-items:center;justify-content:center;
+  color:var(--cream);transition:.25s;}
+.social-row a:hover{background:var(--gold);color:var(--charcoal);}
+.footer-bottom{border-top:1px solid #3a2d22;margin-top:50px;padding-top:22px;display:flex;justify-content:space-between;
+  flex-wrap:wrap;gap:10px;color:#8a7860;font-size:.85rem;}
+@media (max-width:780px){.footer-grid{grid-template-columns:1fr;gap:34px;}}
+
+/* ============ FLOATING BUTTONS ============ */
+.fab-wa{position:fixed;bottom:26px;inset-inline-start:26px;width:60px;height:60px;border-radius:50%;background:var(--whatsapp);
+  display:flex;align-items:center;justify-content:center;z-index:900;box-shadow:0 10px 24px -8px rgba(0,0,0,.5);}
+.fab-wa svg{width:30px;height:30px;color:#0c2515;}
+.fab-wa::before,.fab-wa::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--whatsapp);
+  animation:ring 2.6s ease-out infinite;}
+.fab-wa::after{animation-delay:1.3s;}
+@keyframes ring{0%{transform:scale(1);opacity:.7;}100%{transform:scale(1.9);opacity:0;}}
+.fab-top{position:fixed;bottom:26px;inset-inline-end:26px;width:46px;height:46px;border-radius:50%;background:var(--charcoal);
+  color:var(--gold);display:flex;align-items:center;justify-content:center;z-index:900;opacity:0;pointer-events:none;
+  transition:.3s;border:1px solid var(--gold);}
+.fab-top.show{opacity:1;pointer-events:auto;}
+
+/* ============ FRENCH TYPE OVERRIDE ============ */
+body.lang-fr{--font-display:'Playfair Display', serif;}
+body.lang-fr h1,body.lang-fr h2,body.lang-fr h3{font-style:italic;font-weight:700;letter-spacing:.005em;}
+body.lang-fr .brand-text{font-style:italic;}
+
+/* ============ LANGUAGE TOGGLE ============ */
+.lang-toggle{display:flex;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(212,175,55,.55);
+  border-radius:30px;padding:3px;gap:2px;}
+.lang-btn{padding:6px 14px;border-radius:24px;font-size:.78rem;font-weight:700;color:var(--cream-2);transition:.25s;letter-spacing:.03em;}
+.lang-btn.active{background:var(--gold);color:var(--charcoal);}
+.lang-toggle.mobile{margin-top:6px;}
+
+/* ============ MENU SEARCH ============ */
+.menu-search{position:relative;margin-top:28px;max-width:480px;}
+.menu-search input{width:100%;padding:15px 50px;border-radius:30px;border:1.5px solid #e3d2a2;background:#fffaf0;
+  font-family:var(--font-body);font-size:.98rem;color:var(--ink);transition:.25s;}
+.menu-search input:focus{outline:none;border-color:var(--maroon);box-shadow:0 0 0 4px rgba(138,21,56,.12);}
+.menu-search svg{position:absolute;inset-inline-start:18px;top:50%;transform:translateY(-50%);width:19px;height:19px;
+  color:#8a7458;pointer-events:none;}
+.menu-search .search-clear{position:absolute;inset-inline-end:14px;top:50%;transform:translateY(-50%);width:26px;height:26px;
+  border-radius:50%;background:#e3d2a2;color:#5b4a36;display:none;align-items:center;justify-content:center;font-size:.8rem;}
+.menu-search.has-text .search-clear{display:flex;}
+.search-meta{margin-top:10px;font-size:.85rem;color:#8a7458;min-height:1.2em;}
+.cat.search-hide{display:none;}
+.cat-items li.search-hide{display:none;}
+.menu-no-results{display:none;text-align:center;padding:40px 20px;color:#8a7458;font-size:1rem;}
+.menu-no-results.show{display:block;}
+
+/* ============ BOOKING / PRE-ORDER ============ */
+.book-section{background:var(--cream-2);}
+.book-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:54px;align-items:center;margin-top:46px;}
+.book-card{background:#fffaf0;border:1px solid #e3d2a2;border-radius:22px;padding:34px;box-shadow:var(--shadow-lg);}
+.book-form .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px;}
+.book-form .form-group{display:flex;flex-direction:column;gap:7px;margin-bottom:16px;}
+.book-form label{font-size:.85rem;font-weight:700;color:var(--maroon);}
+.book-form input,.book-form textarea{padding:13px 16px;border-radius:12px;border:1.5px solid #ddc89a;background:#fff;
+  font-family:var(--font-body);font-size:.96rem;color:var(--ink);transition:.25s;resize:vertical;}
+.book-form input:focus,.book-form textarea:focus{outline:none;border-color:var(--maroon);box-shadow:0 0 0 4px rgba(138,21,56,.1);}
+.book-form textarea{min-height:110px;}
+.book-submit{width:100%;justify-content:center;margin-top:6px;}
+.book-note{margin-top:14px;font-size:.82rem;color:#8a7458;display:flex;align-items:flex-start;gap:8px;}
+.book-note svg{width:16px;height:16px;flex-shrink:0;margin-top:2px;color:var(--maroon);}
+.book-success{display:none;margin-top:16px;background:rgba(34,195,94,.12);border:1px solid rgba(34,195,94,.45);
+  color:#0c5a2c;padding:14px 18px;border-radius:12px;font-size:.9rem;font-weight:600;}
+.book-success.show{display:block;}
+.book-list{margin-top:24px;display:flex;flex-direction:column;gap:16px;}
+.book-list-item{display:flex;gap:14px;align-items:flex-start;}
+.book-list-item .q-icon{width:22px;height:22px;color:var(--maroon);flex-shrink:0;margin-top:3px;}
+.book-list-item p{color:#4a3a2c;font-size:.95rem;}
+@media (max-width:920px){.book-grid{grid-template-columns:1fr;gap:32px;}}
+@media (max-width:560px){.book-form .form-row{grid-template-columns:1fr;}}
+</style>
+</head>
+
+<body>
+
+<!-- ============ QAMARIYA SVG SYMBOLS ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="qFull" viewBox="0 0 120 140">
+  <rect x="15" y="80" width="90" height="46" rx="3" fill="none" stroke="currentColor" stroke-width="3"/>
+  <line x1="60" y1="80" x2="60" y2="126" stroke="currentColor" stroke-width="2"/>
+  <line x1="15" y1="103" x2="105" y2="103" stroke="currentColor" stroke-width="2"/>
+  <g>
+    <path class="wedge" d="M60,80 L20,80 L22.4,66.3 Z" fill="var(--emerald)"/>
+    <path class="wedge" d="M60,80 L22.4,66.3 L29.4,54.3 Z" fill="var(--sapphire)"/>
+    <path class="wedge" d="M60,80 L29.4,54.3 L40,45.4 Z" fill="var(--amber)"/>
+    <path class="wedge" d="M60,80 L40,45.4 L53.1,40.6 Z" fill="var(--gold-light)"/>
+    <path class="wedge" d="M60,80 L53.1,40.6 L60,40 Z" fill="var(--ruby)"/>
+    <path class="wedge" d="M60,80 L60,40 L66.9,40.6 Z" fill="var(--emerald)"/>
+    <path class="wedge" d="M60,80 L66.9,40.6 L80,45.4 Z" fill="var(--sapphire)"/>
+    <path class="wedge" d="M60,80 L80,45.4 L90.6,54.3 Z" fill="var(--amber)"/>
+    <path class="wedge" d="M60,80 L90.6,54.3 L97.6,66.3 Z" fill="var(--gold-light)"/>
+    <path class="wedge" d="M60,80 L97.6,66.3 L100,80 Z" fill="var(--ruby)"/>
+  </g>
+  <polyline points="20,80 22.4,66.3 29.4,54.3 40,45.4 53.1,40.6 60,40 66.9,40.6 80,45.4 90.6,54.3 97.6,66.3 100,80"
+    fill="none" stroke="var(--gold)" stroke-width="3" stroke-linejoin="round"/>
+</symbol>
+<symbol id="qLine" viewBox="0 0 120 140">
+  <rect x="15" y="80" width="90" height="46" rx="3" fill="none" stroke="currentColor" stroke-width="4"/>
+  <polyline points="20,80 22.4,66.3 29.4,54.3 40,45.4 53.1,40.6 60,40 66.9,40.6 80,45.4 90.6,54.3 97.6,66.3 100,80"
+    fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M60,80 L60,40 M60,80 L29.4,54.3 M60,80 L90.6,54.3" stroke="currentColor" stroke-width="2" opacity=".55"/>
+  <path d="M60,40 L60,80 L20,80 L22.4,66.3 L29.4,54.3 L40,45.4 L53.1,40.6 Z" fill="currentColor" opacity=".18"/>
+  <path d="M60,40 L60,80 L100,80 L97.6,66.3 L90.6,54.3 L80,45.4 L66.9,40.6 Z" fill="currentColor" opacity=".32"/>
+</symbol>
+</defs>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header id="siteHeader">
+  <div class="container nav-row">
+    <a class="brand" href="#top">
+      <svg class="q-icon brand-mark-float" viewBox="0 0 120 140" style="width:38px;height:44px;"><use href="#qFull"/></svg>
+      <span class="brand-text" data-fr="Yémen <em>Al-Saeed</em>">اليمن <em>السعيد</em></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#top" class="nav-close-link" data-fr="Accueil">الرئيسية</a></li>
+      <li><a href="#about" class="nav-close-link" data-fr="À propos">من نحن</a></li>
+      <li><a href="#dishes" class="nav-close-link" data-fr="Nos plats">أطباقنا المميزة</a></li>
+      <li><a href="#menu" class="nav-close-link" data-fr="Menu complet">القائمة الكاملة</a></li>
+      <li><a href="#gallery" class="nav-close-link" data-fr="Galerie">معرض الصور</a></li>
+      <li><a href="#book" class="nav-close-link" data-fr="Réserver">اطلب مسبقاً</a></li>
+      <li><a href="#visit" class="nav-close-link" data-fr="Nous trouver">موقعنا</a></li>
+      <li>
+        <div class="lang-toggle" id="langToggleDesktop" role="group" aria-label="اختيار اللغة">
+          <button type="button" class="lang-btn active" data-lang="ar">AR</button>
+          <button type="button" class="lang-btn" data-lang="fr">FR</button>
+        </div>
+      </li>
+      <li><a class="nav-cta" href="#" data-wa="السلام عليكم 🌙، أرغب بالتواصل لطلب وجبة من مطعم اليمن السعيد." data-wa-fr="Bonjour 🌙, je souhaite commander un repas au restaurant Yémen Al-Saeed.">
+        <span data-fr="Commander">اطلب الآن</span>
+        <svg class="q-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px;"><path d="M21 11.5a8.5 8.5 0 1 1-4-7.2L21 3l-1.2 4.2a8.4 8.4 0 0 1 1.2 4.3Z"/><path d="M8 10.5c.3 2 2.2 3.9 4.2 4.2"/></svg>
+      </a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1920&q=80');"></div>
+  <div class="hero-veil"></div>
+  <div class="hero-glow"></div>
+  <div class="container hero-content">
+    <svg class="hero-mark" viewBox="0 0 120 140"><use href="#qFull"/></svg>
+    <p class="hero-badge" data-fr="🇾🇪 Premier restaurant yéménite en Tunisie 🇹🇳">🇾🇪 أول مطعم يمني في تونس 🇹🇳</p>
+    <h1 data-fr="Restaurant <em>Yémen Al-Saeed</em>">مطعم اليمن <em>السعيد</em></h1>
+    <p class="hero-tagline" data-fr="Où chaque plat porte la chaleur de l'hospitalité yéménite — mandi, salta, fahsa et grillades, fraîchement préparés comme à Sanaa.">حيث يحمل كل طبق دفء الضيافة اليمنية — مندي، سلتة، فحسة، ومشاوي، طازجة كما في صنعاء.</p>
+    <p class="hero-location">
+      <svg class="q-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px;"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+      <span data-fr="Cité El Wahat, El Ouina — Tunis">حي الواحات، العوينة — تونس العاصمة</span>
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-wa" href="#" data-wa="السلام عليكم 🌙، أرغب بطلب وجبة من مطعم اليمن السعيد — حي الواحات، العوينة." data-wa-fr="Bonjour 🌙, je voudrais commander un repas au restaurant Yémen Al-Saeed — Cité El Wahat, El Ouina.">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:20px;height:20px;"><path d="M21 11.5a8.5 8.5 0 1 1-4-7.2L21 3l-1.2 4.2a8.4 8.4 0 0 1 1.2 4.3Z"/><path d="M8 10.5c.3 2 2.2 3.9 4.2 4.2"/></svg>
+        <span data-fr="Commander via WhatsApp">اطلب عبر واتساب</span>
+      </a>
+      <a href="#menu" class="btn btn-outline" data-fr="Voir le menu complet">تصفح القائمة الكاملة</a>
+    </div>
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="انتقل للأسفل">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:26px;height:26px;"><path d="M6 9l6 6 6-6"/></svg>
+  </a>
+</section>
+
+<div class="frieze" id="frieze1"></div>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="section-padding">
+  <div class="container about-grid">
+    <div class="reveal">
+      <div class="about-frame">
+        <img src="https://images.unsplash.com/photo-1724024702408-e7f08478b680?auto=format&fit=crop&w=900&q=80"
+             alt="مأدبة يمنية تقليدية تجمع أشهى الأطباق الشعبية اليمنية على مائدة واحدة" loading="lazy">
+      </div>
+    </div>
+    <div class="reveal">
+      <p class="eyebrow" data-fr="Notre histoire en Tunisie">قصتنا في تونس</p>
+      <h2 class="section-title" data-fr="La saveur authentique de Sanaa, <em>arrive pour la première fois en Tunisie</em>">نكهة صنعاء الأصيلة، <em>تصل لأول مرة إلى تونس</em></h2>
+      <p class="lede" style="margin-bottom:18px;" data-fr="Le restaurant Yémen Al-Saeed est le premier restaurant yéménite complet à Tunis, ouvert à la Cité El Wahat, El Ouina, pour offrir à la famille tunisienne l'expérience de la table yéménite telle qu'elle est à Sanaa, Aden et Hadramaout : un mandi mijoté lentement, une salta qui mijote au fenugrec, et un pain cuit frais tout au long du service.">
+        مطعم اليمن السعيد هو أول مطعم يمني متكامل في تونس العاصمة، افتُتح في حي الواحات بالعوينة ليقدّم للأسرة التونسية
+        تجربة المائدة اليمنية كما هي في صنعاء وعدن وحضرموت: مندي يُحنذ ببطء، سلتة تفور بالحلبة، وخبز يُخبز طازجاً
+        على مدار الخدمة.
+      </p>
+      <p class="lede" data-fr="Chacun des plus de 170 plats de notre carte est préparé avec des mélanges d'épices yéménites authentiques, dans cet esprit d'hospitalité qui ne connaît pas d'étranger — seulement un invité que nous n'avons pas encore accueilli.">
+        كل طبق من أكثر من 170 طبقاً في قائمتنا يُحضَّر بخلطات بهارات يمنية أصيلة، بروح الضيافة التي لا تعرف الغريب —
+        فقط ضيفاً لم نستقبله بعد.
+      </p>
+      <div class="badge-row">
+        <span class="badge-pill"><svg class="q-icon" viewBox="0 0 120 140"><use href="#qLine"/></svg> <span data-fr="+170 plats yéménites authentiques">+170 طبقاً يمنياً أصيلاً</span></span>
+        <span class="badge-pill"><svg class="q-icon" viewBox="0 0 120 140"><use href="#qLine"/></svg> <span data-fr="17 catégories variées">17 قسماً متنوعاً</span></span>
+        <span class="badge-pill"><svg class="q-icon" viewBox="0 0 120 140"><use href="#qLine"/></svg> <span data-fr="Commande instantanée via WhatsApp">طلب فوري عبر واتساب</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="frieze on-cream" id="frieze2"></div>
+
+<!-- ============ FEATURED DISHES ============ -->
+<section id="dishes" class="section-padding bg-charcoal">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <p class="eyebrow on-dark" style="justify-content:center;" data-fr="Recommandation de la maison">توصية البيت</p>
+      <h2 class="section-title text-cream" data-fr="Du cœur de <em>la cuisine yéménite</em>">من قلب <em>المطبخ اليمني</em></h2>
+    </div>
+    <div class="dish-grid">
+      <div class="dish-card reveal">
+        <div class="dish-frame">
+          <img src="https://images.unsplash.com/photo-1696950170773-db0bf33ca0ca?auto=format&fit=crop&w=700&q=80" alt="مندي لحم الخروف" loading="lazy">
+        </div>
+        <p class="dish-name" data-fr="Mandi à l'agneau">مندي لحم الخروف</p>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-frame">
+          <img src="https://images.unsplash.com/photo-1603496987674-79600a000f55?auto=format&fit=crop&w=700&q=80" alt="مندي دجاج" loading="lazy">
+        </div>
+        <p class="dish-name" data-fr="Mandi au poulet">مندي دجاج</p>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-frame">
+          <img src="https://images.unsplash.com/photo-1520218576172-c1a2df3fa5fc?auto=format&fit=crop&w=700&q=80" alt="سلتة يمنية" loading="lazy">
+        </div>
+        <p class="dish-name" data-fr="Salta">سلتة</p>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-frame">
+          <img src="https://searchforthegheespot.com/wp-content/uploads/2024/03/img_9390.jpg?w=900" alt="فحسة يمنية" loading="lazy">
+        </div>
+        <p class="dish-name" data-fr="Fahsa">فحسة</p>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-frame">
+          <img src="https://images.unsplash.com/photo-1697126248475-a537cc5cce28?auto=format&fit=crop&w=700&q=80" alt="بنت الصحن" loading="lazy">
+        </div>
+        <p class="dish-name" data-fr="Bint Al-Sahn">بنت الصحن</p>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-frame">
+          <img src="https://images.unsplash.com/photo-1773106287475-6a7c1b3e1e13?auto=format&fit=crop&w=700&q=80" alt="قهوة يمنية" loading="lazy">
+        </div>
+        <p class="dish-name" data-fr="Café yéménite">قهوة يمنية</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FULL MENU ============ -->
+<section id="menu" class="section-padding">
+  <div class="container">
+    <div class="menu-intro reveal">
+      <div>
+        <p class="eyebrow" data-fr="Le menu complet">القائمة الكاملة</p>
+        <h2 class="section-title" data-fr="17 catégories, <em>plus de 170 plats</em>">17 قسماً، <em>أكثر من 170 طبقاً</em></h2>
+        <p class="lede" data-fr="Cliquez sur une catégorie pour voir ses plats, et commandez directement via WhatsApp.">اضغط على أي قسم لعرض أطباقه، واطلب مباشرة عبر واتساب.</p>
+      </div>
+      <div class="menu-stats">
+        <div class="menu-stat"><b data-count="170" data-suffix="+">0</b><span data-fr="plats">طبق</span></div>
+        <div class="menu-stat"><b data-count="17" data-suffix="">0</b><span data-fr="catégories">قسماً</span></div>
+        <div class="menu-stat"><b data-count="1" data-suffix="">0</b><span data-fr="clic pour commander">نقرة للطلب</span></div>
+      </div>
+    </div>
+
+    <div class="menu-search reveal">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <input type="text" id="menuSearch" placeholder="ابحث عن طبق... (مثال: مندي، سلتة، فحسة)" data-ph-ar="ابحث عن طبق... (مثال: مندي، سلتة، فحسة)" data-ph-fr="Rechercher un plat... (ex: mandi, salta, fahsa)" autocomplete="off">
+      <button type="button" class="search-clear" id="searchClear" aria-label="مسح البحث">✕</button>
+    </div>
+    <p class="search-meta" id="searchMeta"></p>
+
+    <div class="menu-list reveal" id="menuList">
+
+      <!-- 1 -->
+      <details class="cat">
+        <summary>
+          <span class="cat-icon-wrap"><svg class="q-icon" viewBox="0 0 120 140" style="color:var(--emerald)"><use href="#qLine"/></svg></span>
+          <span class="cat-title" data-fr="Œufs &amp; Légumineuses <span style='color:#8a7458;font-weight:400;'>— œufs, lentilles, haricots et fèves</span>">القلابات والمحروقات <span style="color:#8a7458;font-weight:400;">— بيض، عدس، فاصوليا وفول</span></span>
+          <span class="cat-count" data-fr="37 plats">37 طبقاً</span>
+          <span class="chevron"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </summary>
+        <div class="cat-body">
+          <ul class="cat-items">
+            <li data-fr="Œufs chakchouka">بيض شكشوكة</li><li data-fr="Omelette">بيض أومليت</li><li data-fr="Œufs au plat">بيض عيون</li><li data-fr="Œufs au thon">بيض مع التونة</li>
+            <li data-fr="Lahsa (œufs au fromage)">لحسة (بيض مع الجبنة)</li><li data-fr="Lentilles en sauce">عدس رطب</li><li data-fr="Lentilles sautées">عدس ناشف</li><li data-fr="Haricots blancs en sauce">فاصوليا بيضاء رطب</li>
+            <li data-fr="Haricots épicés (harda)">فاصوليا حرضة</li><li data-fr="Haricots blancs sautés">فاصوليا بيضاء ناشف</li><li data-fr="Haricots aux œufs">فاصوليا مع البيض</li><li data-fr="Haricots au fromage">فاصوليا مع الجبن</li>
+            <li data-fr="Haricots à la daqqa">فاصوليا بالدقة</li><li data-fr="Haricots rouges en sauce">فاصوليا حمراء رطب</li><li data-fr="Haricots rouges sautés épicés">فاصوليا حمراء ناشف حرضة</li><li data-fr="Haricots rouges à la daqqa">فاصوليا حمراء بالدقة</li>
+            <li data-fr="Fèves nature">فول عادي</li><li data-fr="Fèves à l'huile d'olive">فول بزيت الزيتون</li><li data-fr="Fèves épicées (harda)">فول حرضة</li><li data-fr="Fèves aux œufs et fromage">فول بالبيض والجبن</li>
+            <li data-fr="Mathlouth (mélange trio)">مثلوث</li><li data-fr="Petits pois en sauce">بزالية رطب</li><li data-fr="Petits pois épicés">بزالية حرضة</li><li data-fr="Petits pois au thon (sauce ou sauté)">بزالية بالتونة (رطب وناشف)</li>
+            <li data-fr="Thon sauté">تونة قلابة</li><li data-fr="Foie frit">كبدة مقلي</li><li data-fr="Foie en sauce">كبدة رطب</li><li data-fr="Sauté de petits morceaux de bœuf">لحم صغار بقري مقلقل</li>
+            <li data-fr="Sauté de petits morceaux d'agneau">لحم صغار غنمي</li><li data-fr="Mix viande hachée et foie">مكس لحم صغار وكبدة</li><li data-fr="Daqqa (épices pilées)">دقة</li><li data-fr="Majnouna (spécialité sucrée-salée)">مجنونة (طبق حلو مالح مميز)</li>
+            <li data-fr="Fajitas">فهيتا</li><li data-fr="Mexicano au poulet">مكسيكانو دجاج</li><li data-fr="Mexicano à la viande">مكسيكانو لحم</li><li data-fr="Kebab sanaani">كباب صنعاني</li>
+          </ul>
+          <a class="cat-order-btn" href="#" data-wa="السلام عليكم 🌙، أرغب بطلب من قسم القلابات والمحروقات - مطعم اليمن السعيد." data-wa-fr="Bonjour 🌙, je voudrais commander depuis la catégorie Œufs et légumineuses - Restaurant Yémen Al-Saeed." data-fr="Commander dans cette catégorie">اطلب من هذا القسم</a>
+        </div>
+      </details>
+
+      <!-- 2 -->
+      <details class="cat">
+        <summary>
+          <span class="cat-icon-wrap"><svg class="q-icon" viewBox="0 0 120 140" style="color:var(--sapphire)"><use href="#qLine"/></svg></span>
+          <span class="cat-title" data-fr="Plats mijotés <span style='color:#8a7458;font-weight:400;'>— fahsa, salta et oqda</span>">المشكّلات <span style="color:#8a7458;font-weight:400;">— فحسة، سلتة وعقدة</span></span>
+          <span class="cat-count" data-fr="10 plats">10 أطباق</span>
+          <span class="chevron"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </summary>
+        <div class="cat-body">
+          <ul class="cat-items">
+            <li data-fr="Mélange de légumes nature">مشكّل خضار عادي</li><li data-fr="Mélange de légumes au four">مشكّل خضار فرن</li><li data-fr="Masqaa">مصقع</li><li data-fr="Fahsa">فحسة</li>
+            <li data-fr="Salta">سلتة</li><li data-fr="Oqda au poulet">عقدة دجاج</li><li data-fr="Oqda à la viande">عقدة لحم</li><li data-fr="Oqda au poisson">عقدة سمك</li>
+            <li data-fr="Gombo nature">بامية عادي</li><li data-fr="Gombo à la viande">بامية باللحم</li>
+          </ul>
+          <a class="cat-order-btn" href="#" data-wa="السلام عليكم 🌙، أرغب بطلب من قسم المشكّلات - مطعم اليمن السعيد." data-wa-fr="Bonjour 🌙, je voudrais commander depuis la catégorie Plats mijotés - Restaurant Yémen Al-Saeed." data-fr="Commander dans cette catégorie">اطلب من هذا القسم</a>
+        </div>
+      </details>
+
+      <!-- 3 -->
+      <details class="cat">
+        <summary>
+          <span class="cat-icon-wrap"><svg class="q-icon" viewBox="0 0 120 140" style="color:var(--amber)"><use href="#qLine"/></svg></span>
+          <span class="cat-title" data-fr="Mloukhiya yéménite">ملوخية يمنية</span>
+          <span class="cat-count" data-fr="4 plats">4 أطباق</span>
+          <span class="chevron"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </summary>
+        <div class="cat-body">
+          <ul class="cat-items">
+            <li data-fr="Mloukhiya nature">ملوخية عادي</li><li data-fr="Mloukhiya au poulet">ملوخية بالدجاج</li><li data-fr="Mloukhiya à la viande">ملوخية باللحم</li><li data-fr="Mloukhiya au lapin">ملوخية بالأرانب</li>
+          </ul>
+          <a class="cat-order-btn" href="#" data-wa="السلام عليكم 🌙، أرغب بطلب من قسم الملوخية اليمنية - مطعم اليمن السعيد." data-wa-fr="Bonjour 🌙, je voudrais commander depuis la catégorie Mloukhiya yéménite - Restaurant Yémen Al-Saeed." data-fr="Commander dans cette catégorie">اطلب من هذا القسم</a>
+        </div>
+      </details>
+
+      <!-- 4 -->
+      <details class="cat">
+        <summary>
+          <span class="cat-icon-wrap"><svg class="q-icon" viewBox="0 0 120 140" style="color:var(--gold-light)"><use href="#qLine"/></svg></span>
+          <span class="cat-title" data-fr="Plats de poisson <span style='color:#8a7458;font-weight:400;'>— sanouna et poisson moufa</span>">أطباق الأسماك <span style="color:#8a7458;font-weight:400;">— صانونة وسمك موفا</span></span>
+          <span class="cat-count" data-fr="3 plats">3 أطباق</span>
+          <span class="chevron"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </summary>
+        <div class="cat-body">
+          <ul class="cat-items">
+            <li data-fr="Sanouna au poisson">صانونة سمك</li><li data-fr="Sanouna aux crevettes">صانونة جمبري</li><li data-fr="Poisson moufa">سمك موفا</li>
+          </ul>
+          <a class="cat-order-btn" href="#" data-wa="السلام عليكم 🌙، أرغب بطلب من قسم الأسماك - مطعم اليمن السعيد." data-wa-fr="Bonjour 🌙, je voudrais commander depuis la catégorie Poissons - Restaurant Yémen Al-Saeed." data-fr="Commander dans cette catégorie">اطلب من هذا القسم</a>
+        </div>
+      </details>
+
+      <!-- 5 -->
+      <details class="cat">
+        <summary>
+          <span class="cat-icon-wrap"><svg class="q-icon" viewBox="0 0 120 140" style="color:var(--maroon)"><use href="#qLine"/></svg></span>
+          <span class="cat-title" data-fr="Plats de viande au riz <span style='color:#8a7458;font-weight:400;'>(par portion)</span>">أطباق اللحوم مع الأرز <span style="color:#8a7458;font-weight:400;">(بالنفر)</span></span>
+          <span class="cat-count" data-fr="7 plats">7 أطباق</span>
+          <span class="chevron"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </summary>
+        <div class="cat-body">
+          <ul class="cat-items">
+            <li data-fr="Portion d'agneau hanidh au riz">نفر لحم حنيذ مع الرز</li><li data-fr="Portion d'agneau bouilli au riz">نفر لحم مسلوق مع الرز</li><li data-fr="Portion de zorbian à la viande">نفر زربيان لحم</li><li data-fr="Portion de mandi à la viande au riz">نفر لحم مندي مع الرز</li>
+            <li data-fr="Portion de biryani à la viande">نفر برياني لحم</li><li data-fr="Portion de madhghout à la viande">نفر مضغوط لحم</li><li data-fr="Barma à la viande">برمة لحم</li>
+          </ul>
+          <a class="cat-order-btn" href="#" data-wa="السلام عليكم 🌙، أرغب بطلب من قسم اللحوم مع الأرز - مطعم اليمن السعيد." data-wa-fr="Bonjour 🌙, je voudrais commander depuis la catégorie Viande au riz - Restaurant Yémen Al-Saeed." data-fr="Commander dans cette catégorie">اطلب من هذا القسم</a>
+        </div>
+      </details>
+
+      <!-- 6 -->
+      <details class="cat">
+        <summary>
+          <span class="cat-icon-wrap"><svg class="q-icon" viewBox="0 0 120 140" style="color:var(--emerald)"><use href="#qLine"/></svg></span>
+          <span class="cat-title" data-fr="Plats familiaux et de fête <span style='color:#8a7458;font-weight:400;'>à la viande</span>">الوجبات العائلية والعزائم <span style="color:#8a7458;font-weight:400;">باللحم</span></span>
+          <span class="cat-count" data-fr="4 plats">4 أطباق</span>
+          <span class="chevron"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </summary>
+        <div class="cat-body">
+          <ul class="cat-items">
+            <li data-fr="Agneau entier au riz">ذبيحة كاملة مع الرز</li><li data-fr="Demi-agneau au riz">نص ذبيحة مع الرز</li><li data-fr="Quart d'agneau au riz">ربع ذبيحة مع الرز</li><li data-fr="Huitième d'agneau au riz">ثمن ذبيحة مع الرز</li>
+          </ul>
+          <a class="cat-order-btn" href="#" data-wa="السلام عليكم 🌙، أرغب بطلب وجبة عائلية/عزيمة - مطعم اليمن السعيد." data-wa-fr="Bonjour 🌙, je voudrais commander un plat familial/de fête - Restaurant Yémen Al-Saeed." data-fr="Commander dans cette catégorie">اطلب من هذا القسم</a>
+        </div>
+      </details>
+
+      <!-- 7 -->
+      <details class="cat">
+        <summary>
+          <span class="cat-icon-wrap"><svg class="q-icon" viewBox="0 0 120 140" style="color:var(--sapphire)"><use href="#qLine"/></svg></span>
+          <span class="cat-title" data-fr="Plats de poulet au riz <span style='color:#8a7458;font-weight:400;'>— hanidh, mandi, madhghout, biryani, zorbian, bouilli</span>">أطباق الدجاج مع الأرز <span style="color:#8a7458;font-weight:400;">— حنيذ، مندي، مضغوط، برياني، زربيان، مسلوق</span></span>
+          <span class="cat-count" data-fr="17 plats">17 طبقاً</span>
+          <span class="chevron"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </summary>
+        <div class="cat-body">
+          <ul class="cat-items">
+            <li data-fr="Poulet entier hanidh au riz">حبة دجاج حنيذ مع الرز</li><li data-fr="Demi-poulet hanidh au riz">نص حبة دجاج حنيذ مع الرز</li>
+            <li data-fr="Poulet entier mandi au riz">حبة دجاج مندي مع الرز</li><li data-fr="Demi-poulet mandi au riz">نص دجاج مندي مع الرز</li><li data-fr="Quart de poulet mandi au riz">ربع دجاج مندي مع الرز</li>
+            <li data-fr="Poulet entier madhghout au riz">حبة دجاج مضغوط مع الرز</li><li data-fr="Demi-poulet madhghout au riz">نص دجاج مضغوط مع الرز</li><li data-fr="Quart de poulet madhghout au riz">ربع دجاج مضغوط مع الرز</li>
+            <li data-fr="Poulet entier biryani">حبة دجاج برياني</li><li data-fr="Demi-poulet biryani">نص دجاج برياني</li><li data-fr="Quart de poulet biryani">ربع دجاج برياني</li>
+            <li data-fr="Poulet entier zorbian">حبة دجاج زربيان</li><li data-fr="Demi-poulet zorbian">نص دجاج زربيان</li><li data-fr="Quart de poulet zorbian">ربع دجاج زربيان</li>
+            <li data-fr="Poulet entier bouilli">حبة دجاج مسلوق</li><li data-fr="Demi-poulet bouilli">نص دجاج مسلوق</li><li data-fr="Quart de poulet bouilli">ربع دجاج مسلوق</li>
+          </ul>
+          <a class="cat-order-btn" href="#" data-wa="السلام عليكم 🌙، أرغب بطلب من قسم الدجاج مع الأرز - مطعم اليمن السعيد." data-wa-fr="Bonjour 🌙, je voudrais commander depuis la catégorie Poulet au riz - Restaurant Yémen Al-Saeed." data-fr="Commander dans cette catégorie">اطلب من هذا القسم</a>
+        </div>
+      </details>
+
+      <!-- 8 -->
+      <details class="cat">
+        <summary>
+          <span class="cat-icon-wrap"><svg class="q-icon" viewBox="0 0 120 140" style="color:var(--amber)"><use href="#qLine"/></svg></span>
+          <span class="cat-title" data-fr="Grillades <span style='color:#8a7458;font-weight:400;'>— agneau, bœuf, poulet, foie et plateau mixte</span>">أطباق المشوي <span style="color:#8a7458;font-weight:400;">— خروف، بقري، دجاج، كبدة وصحن مشاوي</span></span>
+          <span class="cat-count" data-fr="13 plats">13 طبقاً</span>
+          <span class="chevron"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </summary>
+        <div class="cat-body">
+          <ul class="cat-items">
+            <li data-fr="Portion d'agneau grillé">نفر لحم خروف مشوي</li><li data-fr="Portion de côtelettes d'agneau">نفر ريش لحم خروف</li>
+            <li data-fr="Portion de bœuf grillé">نفر لحم بقري مشوي</li><li data-fr="Portion de côtelettes de bœuf">نفر ريش بقري مشوي</li>
+            <li data-fr="Poulet entier grillé">حبة دجاج مشوي</li><li data-fr="Demi-poulet grillé">نصف دجاج مشوي</li><li data-fr="Quart de poulet grillé">ربع دجاج مشوي</li>
+            <li data-fr="Portion de foie grillé">نفر كبدة مشوي</li>
+            <li data-fr="Portion de kebab de viande">نفر كباب لحم</li><li data-fr="Portion de kebab d'agneau">نفر كباب خروف</li><li data-fr="Portion de kebab de poulet">نفر كباب دجاج</li><li data-fr="Portion de chich taouk">نفر شيش طاووق</li><li data-fr="Portion de tikka de viande">نفر تكة لحم</li>
+          </ul>
+          <p style="font-size:.85rem;color:#8a7458;margin:8px 0 -6px;">آخر خمسة أطباق يشكّلون "صحن مشاوي اليمن السعيد"</p>
+          <a class="cat-order-btn" href="#" data-wa="السلام عليكم 🌙، أرغب بطلب من قسم المشاوي - مطعم اليمن السعيد." data-wa-fr="Bonjour 🌙, je voudrais commander depuis la catégorie Grillades - Restaurant Yémen Al-Saeed." data-fr="Commander dans cette catégorie">اطلب من هذا القسم</a>
+        </div>
+      </details>
+
+      <!-- 9 -->
+      <details class="cat">
+        <summary>
+          <span class="cat-icon-wrap"><svg class="q-icon" viewBox="0 0 120 140" style="color:var(--gold-light)"><use href="#qLine"/></svg></span>
+          <span class="cat-title" data-fr="Plats madhbi <span style='color:#8a7458;font-weight:400;'>— agneau, bœuf et poulet</span>">أطباق المضبي <span style="color:#8a7458;font-weight:400;">— خروف، بقري ودجاج</span></span>
+          <span class="cat-count" data-fr="6 plats">6 أطباق</span>
+          <span class="chevron"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </summary>
+        <div class="cat-body">
+          <ul class="cat-items">
+            <li data-fr="Portion d'agneau madhbi">نفر لحم خروف مضبي</li><li data-fr="Portion de côtelettes d'agneau madhbi">نفر ريش خروف مضبي</li>
+            <li data-fr="Portion de bœuf madhbi">نفر لحم بقري مضبي</li><li data-fr="Portion de côtelettes de bœuf madhbi">نفر ريش بقري مضبي</li>
+            <li data-fr="Poulet entier madhbi">حبة دجاج مضبي</li><li data-fr="Demi-poulet madhbi">نصف دجاج مضبي</li>
+          </ul>
+          <a class="cat-order-btn" href="#" data-wa="السلام عليكم 🌙، أرغب بطلب من قسم المضبي - مطعم اليمن السعيد." data-wa-fr="Bonjour 🌙, je voudrais commander depuis la catégorie Madhbi - Restaurant Yémen Al-Saeed." data-fr="Commander dans cette catégorie">اطلب من هذا القسم</a>
+        </div>
+      </details>
+
+      <!-- 10 -->
+      <details class="cat">
+        <summary>
+          <span class="cat-icon-wrap"><svg class="q-icon" viewBox="0 0 120 140" style="color:var(--maroon)"><use href="#qLine"/></svg></span>
+          <span class="cat-title" data-fr="Pains <span style='color:#8a7458;font-weight:400;'>— fraîchement cuits chaque jour</span>">المخبوزات <span style="color:#8a7458;font-weight:400;">— خبز طازج يومياً</span></span>
+          <span class="cat-count" data-fr="5 types">5 أنواع</span>
+          <span class="chevron"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </summary>
+        <div class="cat-body">
+          <ul class="cat-items">
+            <li data-fr="Pain double">حبة خبز دبل</li><li data-fr="Pain simple">حبة خبز سنجل</li><li data-fr="Pain double moelleux">خبز دبل رطب</li><li data-fr="Pain simple moelleux">خبز سنجل رطب</li><li data-fr="Pain karass">حبة خبز كرس</li>
+          </ul>
+          <a class="cat-order-btn" href="#" data-wa="السلام عليكم 🌙، أرغب بطلب من قسم المخبوزات - مطعم اليمن السعيد." data-wa-fr="Bonjour 🌙, je voudrais commander depuis la catégorie Pains - Restaurant Yémen Al-Saeed." data-fr="Commander dans cette catégorie">اطلب من هذا القسم</a>
+        </div>
+      </details>
+
+      <!-- 11 -->
+      <details class="cat">
+        <summary>
+          <span class="cat-icon-wrap"><svg class="q-icon" viewBox="0 0 120 140" style="color:var(--emerald)"><use href="#qLine"/></svg></span>
+          <span class="cat-title" data-fr="Matbaq salé">المطبق المالح</span>
+          <span class="cat-count" data-fr="5 plats">5 أطباق</span>
+          <span class="chevron"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </summary>
+        <div class="cat-body">
+          <ul class="cat-items">
+            <li data-fr="Matbaq œufs et légumes">مطبق بيض وخضار</li><li data-fr="Matbaq œufs et fromage">مطبق بيض وجبن</li><li data-fr="Matbaq à la viande hachée">مطبق باللحم المفروم</li><li data-fr="Matbaq au thon">مطبق تونة</li>
+            <li data-fr="Matbaq mix salé Al-Saeed">مطبق مكس مالح اليمن السعيد</li>
+          </ul>
+          <a class="cat-order-btn" href="#" data-wa="السلام عليكم 🌙، أرغب بطلب من قسم المطبق المالح - مطعم اليمن السعيد." data-wa-fr="Bonjour 🌙, je voudrais commander depuis la catégorie Matbaq salé - Restaurant Yémen Al-Saeed." data-fr="Commander dans cette catégorie">اطلب من هذا القسم</a>
+        </div>
+      </details>
+
+      <!-- 12 -->
+      <details class="cat">
+        <summary>
+          <span class="cat-icon-wrap"><svg class="q-icon" viewBox="0 0 120 140" style="color:var(--sapphire)"><use href="#qLine"/></svg></span>
+          <span class="cat-title" data-fr="Matbaq sucré">المطبق الحلو</span>
+          <span class="cat-count" data-fr="5 plats">5 أطباق</span>
+          <span class="chevron"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </summary>
+        <div class="cat-body">
+          <ul class="cat-items">
+            <li data-fr="Matbaq à la banane">مطبق موز</li><li data-fr="Matbaq banane et miel">مطبق موز وعسل</li><li data-fr="Matbaq à la crème">مطبق قشطة</li><li data-fr="Matbaq crème et miel">مطبق قشطة وعسل</li>
+            <li data-fr="Matbaq mix sucré Al-Saeed">مطبق مكس حلو اليمن السعيد</li>
+          </ul>
+          <a class="cat-order-btn" href="#" data-wa="السلام عليكم 🌙، أرغب بطلب من قسم المطبق الحلو - مطعم اليمن السعيد." data-wa-fr="Bonjour 🌙, je voudrais commander depuis la catégorie Matbaq sucré - Restaurant Yémen Al-Saeed." data-fr="Commander dans cette catégorie">اطلب من هذا القسم</a>
+        </div>
+      </details>
+
+      <!-- 13 -->
+      <details class="cat">
+        <summary>
+          <span class="cat-icon-wrap"><svg class="q-icon" viewBox="0 0 120 140" style="color:var(--amber)"><use href="#qLine"/></svg></span>
+          <span class="cat-title" data-fr="Sahaouq et entrées">السحاوق والمقبلات</span>
+          <span class="cat-count" data-fr="6 plats">6 أطباق</span>
+          <span class="chevron"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </summary>
+        <div class="cat-body">
+          <ul class="cat-items">
+            <li data-fr="Sahaouq nature">سحاوق عادي</li><li data-fr="Sahaouq au fromage">سحاوق جبن</li><li data-fr="Sahaouq vert piquant">سحاوق أخضر حار</li><li data-fr="Sauce achar">صلصة عشار</li>
+            <li data-fr="Sauce à l'ail">ثومية</li><li data-fr="Assortiment d'entrées">مكس مقبلات</li>
+          </ul>
+          <a class="cat-order-btn" href="#" data-wa="السلام عليكم 🌙، أرغب بطلب من قسم السحاوق والمقبلات - مطعم اليمن السعيد." data-wa-fr="Bonjour 🌙, je voudrais commander depuis la catégorie Sahaouq et entrées - Restaurant Yémen Al-Saeed." data-fr="Commander dans cette catégorie">اطلب من هذا القسم</a>
+        </div>
+      </details>
+
+      <!-- 14 -->
+      <details class="cat">
+        <summary>
+          <span class="cat-icon-wrap"><svg class="q-icon" viewBox="0 0 120 140" style="color:var(--gold-light)"><use href="#qLine"/></svg></span>
+          <span class="cat-title" data-fr="Soupes">الشوربة</span>
+          <span class="cat-count" data-fr="4 types">4 أنواع</span>
+          <span class="chevron"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </summary>
+        <div class="cat-body">
+          <ul class="cat-items">
+            <li data-fr="Bouillon">مرق</li><li data-fr="Soupe à l'avoine">شوربة شوفان</li><li data-fr="Soupe lissan al-asfour">شوربة لسان العصفور</li><li data-fr="Soupe de lentilles">شوربة عدس</li>
+          </ul>
+          <a class="cat-order-btn" href="#" data-wa="السلام عليكم 🌙، أرغب بطلب من قسم الشوربة - مطعم اليمن السعيد." data-wa-fr="Bonjour 🌙, je voudrais commander depuis la catégorie Soupes - Restaurant Yémen Al-Saeed." data-fr="Commander dans cette catégorie">اطلب من هذا القسم</a>
+        </div>
+      </details>
+
+      <!-- 15 -->
+      <details class="cat">
+        <summary>
+          <span class="cat-icon-wrap"><svg class="q-icon" viewBox="0 0 120 140" style="color:var(--maroon)"><use href="#qLine"/></svg></span>
+          <span class="cat-title" data-fr="Salades">السلطات</span>
+          <span class="cat-count" data-fr="6 types">6 أنواع</span>
+          <span class="chevron"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </summary>
+        <div class="cat-body">
+          <ul class="cat-items">
+            <li data-fr="Salade verte nature">سلطة خضراء عادي</li><li data-fr="Salade en tranches">سلطة شرائح</li><li data-fr="Salade au thon">سلطة بالتونة</li>
+            <li data-fr="Salade grillée">سلطة مشوية</li><li data-fr="Salade fattouche">سلطة فتوش</li><li data-fr="Salade yaourt et concombre">سلطة لبن وخيار</li>
+          </ul>
+          <a class="cat-order-btn" href="#" data-wa="السلام عليكم 🌙، أرغب بطلب من قسم السلطات - مطعم اليمن السعيد." data-wa-fr="Bonjour 🌙, je voudrais commander depuis la catégorie Salades - Restaurant Yémen Al-Saeed." data-fr="Commander dans cette catégorie">اطلب من هذا القسم</a>
+        </div>
+      </details>
+
+      <!-- 16 -->
+      <details class="cat">
+        <summary>
+          <span class="cat-icon-wrap"><svg class="q-icon" viewBox="0 0 120 140" style="color:var(--emerald)"><use href="#qLine"/></svg></span>
+          <span class="cat-title" data-fr="Jus et boissons">العصائر والمشروبات</span>
+          <span class="cat-count" data-fr="25 types">25 نوعاً</span>
+          <span class="chevron"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </summary>
+        <div class="cat-body">
+          <ul class="cat-items">
+            <li data-fr="Arousi nature">عرائسي عادي</li><li data-fr="Arousi royal">عرائسي ملكي</li><li data-fr="Fakhfakhina">فخفخينا</li><li data-fr="Jus de goyave">جوافة</li>
+            <li data-fr="Cocktail de fruits">كوكتيل</li><li data-fr="Cocktail aux fruits secs">كوكتيل بالمكسرات</li><li data-fr="Jus de mangue">مانجو عادي</li><li data-fr="Mangue au lait">مانجو بالحليب</li>
+            <li data-fr="Jus d'orange">برتقال عادي</li><li data-fr="Orange pressée">برتقال كبس</li><li data-fr="Jus de fraise">فراولة عادي</li><li data-fr="Fraise au lait">فراولة بالحليب</li>
+            <li data-fr="Jus de kiwi">كيوي</li><li data-fr="Jus de melon">شمام</li><li data-fr="Jus de pastèque">دلاع</li><li data-fr="Jus de banane">موز عادي</li>
+            <li data-fr="Banane au lait">موز بالحليب</li><li data-fr="Banane et avocat">موز وأفوكادو</li><li data-fr="Avocat">أفوكادو</li><li data-fr="Citronnade">ليمون عادي</li>
+            <li data-fr="Citron au lait">ليمون بالحليب</li><li data-fr="Citron menthe relax">ليمون بالنعناع ريلاكس</li><li data-fr="Salade de fruits">سلطة فواكه</li><li data-fr="Chocolat au lait">شوكولاتة بالحليب</li>
+            <li data-fr="Chocolat chaud">هوت شوكليت</li>
+          </ul>
+          <a class="cat-order-btn" href="#" data-wa="السلام عليكم 🌙، أرغب بطلب من قسم العصائر والمشروبات - مطعم اليمن السعيد." data-wa-fr="Bonjour 🌙, je voudrais commander depuis la catégorie Jus et boissons - Restaurant Yémen Al-Saeed." data-fr="Commander dans cette catégorie">اطلب من هذا القسم</a>
+        </div>
+      </details>
+
+      <!-- 17 -->
+      <details class="cat">
+        <summary>
+          <span class="cat-icon-wrap"><svg class="q-icon" viewBox="0 0 120 140" style="color:var(--sapphire)"><use href="#qLine"/></svg></span>
+          <span class="cat-title" data-fr="Desserts <span style='color:#8a7458;font-weight:400;'>— à commencer par le bint al-sahn</span>">الحلويات <span style="color:#8a7458;font-weight:400;">— وعلى رأسها بنت الصحن</span></span>
+          <span class="cat-count" data-fr="18 types">18 نوعاً</span>
+          <span class="chevron"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </summary>
+        <div class="cat-body">
+          <ul class="cat-items">
+            <li data-fr="Bint Al-Sahn ✦">بنت الصحن ✦</li><li data-fr="Kunafa">كنافة</li><li data-fr="Masoub royal">معصوب ملكي</li><li data-fr="Masoub nature">معصوب عادي</li>
+            <li data-fr="Arika royal">عريكة ملكي</li><li data-fr="Arika nature">عريكة عادي</li><li data-fr="Marsa">مرسة</li><li data-fr="Fatta banane royale">فتة موز ملكي</li>
+            <li data-fr="Fatta banane nature">فتة موز عادي</li><li data-fr="Fatta dattes nature">فتة تمر عادي</li><li data-fr="Fatta dattes royale">فتة تمر ملكي</li><li data-fr="Fatta zabidi">فتة زبيدي</li>
+            <li data-fr="Mix trio">مكس ثلاثي</li><li data-fr="Part de bint al-sahn">قطعة بنت الصحن</li><li data-fr="Harissa sucrée">هريسة</li><li data-fr="Douceur hadramie">حلوى حضرمية</li>
+            <li data-fr="Ravani">رواني</li><li data-fr="Basboussa">بسبوسة</li>
+          </ul>
+          <a class="cat-order-btn" href="#" data-wa="السلام عليكم 🌙، أرغب بطلب من قسم الحلويات - مطعم اليمن السعيد." data-wa-fr="Bonjour 🌙, je voudrais commander depuis la catégorie Desserts - Restaurant Yémen Al-Saeed." data-fr="Commander dans cette catégorie">اطلب من هذا القسم</a>
+        </div>
+      </details>
+
+    </div>
+
+    <p class="menu-no-results" id="menuNoResults">
+      <span data-fr="Aucun plat ne correspond à votre recherche.">لم يتم العثور على أطباق مطابقة لبحثك.</span>
+    </p>
+  </div>
+</section>
+
+<div class="frieze" id="frieze3"></div>
+
+<!-- ============ GALLERY ============ -->
+<section id="gallery" class="section-padding bg-charcoal">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <p class="eyebrow on-dark" style="justify-content:center;" data-fr="À l'intérieur d'Al-Saeed">داخل اليمن السعيد</p>
+      <h2 class="section-title text-cream" data-fr="Un aperçu de <em>notre table</em>">لمحة من <em>مائدتنا</em></h2>
+    </div>
+    <div class="gallery-grid reveal">
+      <figure class="g-item g1"><img src="https://images.unsplash.com/photo-1748540459503-19efc015143b?auto=format&fit=crop&w=700&q=80" alt="مائدة شهية في مطعم اليمن السعيد" loading="lazy"></figure>
+      <figure class="g-item g2"><img src="https://images.unsplash.com/photo-1758745464235-ccb8c1253074?auto=format&fit=crop&w=700&q=80" alt="بهارات يمنية تقليدية" loading="lazy"></figure>
+      <figure class="g-item g3"><img src="https://images.unsplash.com/photo-1724024702777-54cffe52d2aa?auto=format&fit=crop&w=700&q=80" alt="مأدبة يمنية مشتركة" loading="lazy"></figure>
+      <figure class="g-item g4"><img src="https://images.unsplash.com/photo-1612569188733-05e38c694a0a?auto=format&fit=crop&w=900&q=80" alt="تحضير الأطباق طازجة يومياً" loading="lazy"></figure>
+      <figure class="g-item g5"><img src="https://images.unsplash.com/photo-1774791500971-ddaafd214520?auto=format&fit=crop&w=700&q=80" alt="قهوة يمنية من الدلة" loading="lazy"></figure>
+      <figure class="g-item g6"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80" alt="صحن مشاوي اليمن السعيد" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BOOK / PRE-ORDER ============ -->
+<section id="book" class="section-padding book-section">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <p class="eyebrow" style="justify-content:center;" data-fr="Commande à l'avance">اطلب مسبقاً</p>
+      <h2 class="section-title" data-fr="Réservez votre <em>commande à l'avance</em>">احجز <em>طلبك مسبقاً</em></h2>
+      <p class="lede" style="margin:0 auto;text-align:center;" data-fr="Une réception ou un événement à organiser ? Remplissez vos informations et les détails de la commande, nous vous redirigerons directement vers WhatsApp pour confirmer.">عندكم عزيمة أو مناسبة؟ املأ بياناتك وتفاصيل طلبك، وسنحوّلك مباشرة إلى واتساب لتأكيد الحجز.</p>
+    </div>
+
+    <div class="book-grid">
+      <div class="reveal">
+        <div class="book-list">
+          <div class="book-list-item">
+            <svg class="q-icon" viewBox="0 0 120 140"><use href="#qLine"/></svg>
+            <p data-fr="Idéal pour les grandes commandes, réceptions et occasions spéciales — réservez quelques heures à l'avance.">مثالية للطلبات الكبيرة والعزائم والمناسبات الخاصة — احجز قبل الموعد بساعات كافية.</p>
+          </div>
+          <div class="book-list-item">
+            <svg class="q-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.5 8.5 0 1 1-4-7.2L21 3l-1.2 4.2a8.4 8.4 0 0 1 1.2 4.3Z"/><path d="M8 10.5c.3 2 2.2 3.9 4.2 4.2"/></svg>
+            <p data-fr="On reçoit tout de suite votre demande sur WhatsApp et on vous contacte pour confirmer.">نستلم طلبك فوراً على واتساب ونتواصل معك لتأكيد كل التفاصيل.</p>
+          </div>
+          <div class="book-list-item">
+            <svg class="q-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+            <p data-fr="Indiquez la date et l'heure souhaitées, on s'occupe du reste.">حدد التاريخ والوقت الذي يناسبك، ونحن نهتم بالباقي.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <div class="book-card">
+          <form class="book-form" id="bookForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="bkName" data-fr="Nom complet *">الاسم الكامل *</label>
+                <input type="text" id="bkName" name="bkName" required placeholder="مثال: أحمد بن علي" data-ph-ar="مثال: أحمد بن علي" data-ph-fr="ex: Ahmed Ben Ali">
+              </div>
+              <div class="form-group">
+                <label for="bkPhone" data-fr="Numéro de téléphone *">رقم الهاتف *</label>
+                <input type="tel" id="bkPhone" name="bkPhone" required placeholder="مثال: 22 333 444" data-ph-ar="مثال: 22 333 444" data-ph-fr="ex: 22 333 444">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="bkDate" data-fr="Date souhaitée">التاريخ المفضّل</label>
+                <input type="date" id="bkDate" name="bkDate">
+              </div>
+              <div class="form-group">
+                <label for="bkTime" data-fr="Heure souhaitée">الوقت المفضّل</label>
+                <input type="time" id="bkTime" name="bkTime">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="bkOrder" data-fr="Détails de la commande *">تفاصيل الطلب *</label>
+              <textarea id="bkOrder" name="bkOrder" required placeholder="مثال: 2 مندي دجاج، 1 سلتة، 3 عصير مانجو..." data-ph-ar="مثال: 2 مندي دجاج، 1 سلتة، 3 عصير مانجو..." data-ph-fr="ex: 2 mandi poulet, 1 salta, 3 jus de mangue..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-wa book-submit">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:20px;height:20px;"><path d="M21 11.5a8.5 8.5 0 1 1-4-7.2L21 3l-1.2 4.2a8.4 8.4 0 0 1 1.2 4.3Z"/><path d="M8 10.5c.3 2 2.2 3.9 4.2 4.2"/></svg>
+              <span data-fr="Envoyer la commande via WhatsApp">إرسال الطلب عبر واتساب</span>
+            </button>
+            <p class="book-note">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+              <span data-fr="Vos informations seront envoyées directement sur notre WhatsApp — nous vous contacterons pour confirmer la réservation.">سيتم إرسال بياناتك مباشرة إلى واتساب المطعم — سنتواصل معك لتأكيد الحجز.</span>
+            </p>
+            <p class="book-success" id="bookSuccess">
+              <span data-fr="C'est ouvert ! Terminez l'envoi sur WhatsApp pour confirmer votre réservation.">تم الفتح! أكمل الإرسال عبر واتساب لتأكيد حجزك.</span>
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT / LOCATION ============ -->
+<section id="visit" class="section-padding bg-maroon">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <p class="eyebrow on-dark" style="justify-content:center;" data-fr="Venez nous voir">زورونا</p>
+      <h2 class="section-title text-cream" data-fr="Premier restaurant yéménite <em>en Tunisie</em>">أول مطعم يمني <em>في تونس</em></h2>
+    </div>
+
+    <div class="visit-grid" style="margin-top:50px;">
+      <div class="reveal">
+        <div class="info-card">
+          <div class="info-row">
+            <svg class="q-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <div><h3 data-fr="Adresse">العنوان</h3><p data-fr="Cité El Wahat, El Ouina, Tunis, Tunisie">حي الواحات، العوينة، تونس العاصمة، تونس</p></div>
+          </div>
+          <div class="info-row">
+            <svg class="q-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.5 8.5 0 1 1-4-7.2L21 3l-1.2 4.2a8.4 8.4 0 0 1 1.2 4.3Z"/><path d="M8 10.5c.3 2 2.2 3.9 4.2 4.2"/></svg>
+            <div><h3 data-fr="Commande et contact (WhatsApp)">الطلب والتواصل (واتساب)</h3><p><a href="https://wa.me/21656148606" target="_blank" rel="noopener">+216 56 148 606</a></p></div>
+          </div>
+          <div class="info-row">
+            <svg class="q-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+            <div><h3 data-fr="Horaires">ساعات العمل</h3><p data-fr="Tous les jours · 11h00 – 23h30">يومياً · 11:00 صباحاً – 11:30 مساءً</p></div>
+          </div>
+          <div class="info-row">
+            <svg class="q-icon" viewBox="0 0 120 140"><use href="#qLine"/></svg>
+            <div><h3 data-fr="Conseil">توصية</h3><p data-fr="Pour les grandes commandes et réceptions, contactez-nous via WhatsApp suffisamment à l'avance.">للطلبات الكبيرة والعزائم، يفضَّل التواصل عبر واتساب قبل الموعد بوقت كافٍ.</p></div>
+          </div>
+        </div>
+
+        <div class="visit-cta">
+          <p data-fr="Prêts à recevoir votre commande dès maintenant">جاهزون لاستقبال طلبك الآن</p>
+          <a class="btn btn-gold" href="#" data-wa="السلام عليكم 🌙، أرغب بطلب وجبة من مطعم اليمن السعيد — حي الواحات، العوينة، تونس." data-wa-fr="Bonjour 🌙, je voudrais commander un repas au restaurant Yémen Al-Saeed — Cité El Wahat, El Ouina, Tunis.">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:20px;height:20px;"><path d="M21 11.5a8.5 8.5 0 1 1-4-7.2L21 3l-1.2 4.2a8.4 8.4 0 0 1 1.2 4.3Z"/><path d="M8 10.5c.3 2 2.2 3.9 4.2 4.2"/></svg>
+            <span data-fr="Contactez-nous maintenant">تواصل معنا الآن</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="reveal map-frame">
+        <iframe title="خريطة موقع مطعم اليمن السعيد - حي الواحات، العوينة"
+          src="https://maps.google.com/maps?q=Hay%20El%20Wahat%2C%20El%20Ouina%2C%20Tunis&t=&z=14&ie=UTF8&iwloc=&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="#top">
+        <svg class="q-icon brand-mark-float" viewBox="0 0 120 140" style="width:36px;height:42px;"><use href="#qFull"/></svg>
+        <span class="brand-text" data-fr="Yémen <em>Al-Saeed</em>">اليمن <em>السعيد</em></span>
+      </a>
+      <p class="footer-tagline" data-fr="Premier restaurant yéménite en Tunisie — la saveur authentique de Sanaa à la Cité El Wahat, El Ouina.">أول مطعم يمني في تونس — نكهة صنعاء الأصيلة في حي الواحات، العوينة.</p>
+      <div class="social-row">
+        <a href="#" aria-label="فيسبوك"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.7-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12Z"/></svg></a>
+        <a href="#" aria-label="إنستغرام"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+        <a href="https://wa.me/21656148606" target="_blank" rel="noopener" aria-label="واتساب"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.5 8.5 0 1 1-4-7.2L21 3l-1.2 4.2a8.4 8.4 0 0 1 1.2 4.3Z"/><path d="M8 10.5c.3 2 2.2 3.9 4.2 4.2"/></svg></a>
+      </div>
+    </div>
+
+    <div>
+      <h3 class="footer-heading" data-fr="Explorer">استكشف</h3>
+      <ul class="footer-links">
+        <li><a href="#about" data-fr="À propos">من نحن</a></li>
+        <li><a href="#dishes" data-fr="Nos plats vedettes">أطباقنا المميزة</a></li>
+        <li><a href="#menu" data-fr="Menu complet">القائمة الكاملة</a></li>
+        <li><a href="#gallery" data-fr="Galerie">معرض الصور</a></li>
+        <li><a href="#book" data-fr="Réserver une commande">اطلب مسبقاً</a></li>
+        <li><a href="#visit" data-fr="Nous trouver">موقعنا</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="footer-heading" data-fr="Informations">معلومات</h3>
+      <ul class="footer-links">
+        <li data-fr="Cité El Wahat, El Ouina, Tunis">حي الواحات، العوينة، تونس</li>
+        <li data-fr="Tous les jours 11h00 – 23h30">يومياً 11:00 ص – 11:30 م</li>
+        <li><a href="https://wa.me/21656148606" target="_blank" rel="noopener" data-fr="WhatsApp : +216 56 148 606">واتساب: +216 56 148 606</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p><span data-fr="©">©</span> <span id="year"></span> <span data-fr="Restaurant Yémen Al-Saeed. Tous droits réservés.">مطعم اليمن السعيد. جميع الحقوق محفوظة.</span></p>
+    <p data-fr="Premier restaurant yéménite en Tunisie — Cité El Wahat, El Ouina 🇾🇪🇹🇳">أول مطعم يمني في تونس — حي الواحات، العوينة 🇾🇪🇹🇳</p>
+  </div>
+</footer>
+
+<!-- ============ FLOATING BUTTONS ============ -->
+<a class="fab-wa" href="#" data-wa="السلام عليكم 🌙، أرغب بطلب وجبة من مطعم اليمن السعيد." data-wa-fr="Bonjour 🌙, je voudrais commander un repas au restaurant Yémen Al-Saeed." aria-label="اطلب عبر واتساب">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.5 8.5 0 1 1-4-7.2L21 3l-1.2 4.2a8.4 8.4 0 0 1 1.2 4.3Z"/><path d="M8 10.5c.3 2 2.2 3.9 4.2 4.2"/></svg>
+</a>
+<button class="fab-top" id="fabTop" aria-label="العودة إلى الأعلى">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+</button>
+
+<script>
+(function(){
+  const WA_BASE = 'https://wa.me/21656148606?text=';
+  var currentLang = 'ar';
+
+  // ---- WhatsApp links (language-aware) ----
+  function applyWaLinks(lang){
+    document.querySelectorAll('[data-wa]').forEach(function(el){
+      var msg = (lang === 'fr' && el.getAttribute('data-wa-fr')) ? el.getAttribute('data-wa-fr') : el.getAttribute('data-wa');
+      el.setAttribute('href', WA_BASE + encodeURIComponent(msg));
+      el.setAttribute('target','_blank');
+      el.setAttribute('rel','noopener');
+    });
+  }
+  applyWaLinks(currentLang);
+
+  // footer year
+  var y = document.getElementById('year');
+  if(y) y.textContent = new Date().getFullYear();
+
+  // mobile nav
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+  document.querySelectorAll('.nav-close-link').forEach(function(a){
+    a.addEventListener('click', function(){ links.classList.remove('open'); });
+  });
+
+  // header scroll state
+  var header = document.getElementById('siteHeader');
+  var fabTop = document.getElementById('fabTop');
+  window.addEventListener('scroll', function(){
+    var s = window.scrollY > 40;
+    header.classList.toggle('scrolled', s);
+    fabTop.classList.toggle('show', window.scrollY > 500);
+  });
+
+  fabTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // ---- LANGUAGE TOGGLE (AR / FR) ----
+  var frEls = Array.prototype.slice.call(document.querySelectorAll('[data-fr]'));
+  frEls.forEach(function(el){ el.dataset.arCache = el.innerHTML; });
+  var phEls = Array.prototype.slice.call(document.querySelectorAll('[data-ph-fr]'));
+
+  function setLanguage(lang){
+    currentLang = lang;
+    document.documentElement.setAttribute('lang', lang === 'fr' ? 'fr' : 'ar');
+    document.documentElement.setAttribute('dir', lang === 'fr' ? 'ltr' : 'rtl');
+    document.body.classList.toggle('lang-fr', lang === 'fr');
+
+    frEls.forEach(function(el){
+      el.innerHTML = (lang === 'fr') ? el.getAttribute('data-fr') : el.dataset.arCache;
+    });
+    phEls.forEach(function(el){
+      var ph = (lang === 'fr') ? el.getAttribute('data-ph-fr') : el.getAttribute('data-ph-ar');
+      if(ph !== null) el.setAttribute('placeholder', ph);
+    });
+    document.querySelectorAll('.lang-btn').forEach(function(btn){
+      btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+    });
+    applyWaLinks(lang);
+    runMenuSearch(); // refresh "no results" text language
+  }
+
+  document.querySelectorAll('.lang-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      setLanguage(btn.getAttribute('data-lang'));
+    });
+  });
+
+  // ---- MENU SEARCH ----
+  var searchInput = document.getElementById('menuSearch');
+  var searchClearBtn = document.getElementById('searchClear');
+  var searchWrap = searchInput ? searchInput.closest('.menu-search') : null;
+  var searchMeta = document.getElementById('searchMeta');
+  var noResults = document.getElementById('menuNoResults');
+  var allCats = Array.prototype.slice.call(document.querySelectorAll('#menuList .cat'));
+
+  function runMenuSearch(){
+    if(!searchInput) return;
+    var q = searchInput.value.trim().toLocaleLowerCase('ar');
+    searchWrap.classList.toggle('has-text', q.length > 0);
+
+    if(!q){
+      allCats.forEach(function(cat){
+        cat.classList.remove('search-hide');
+        cat.querySelectorAll('li').forEach(function(li){ li.classList.remove('search-hide'); });
+        cat.open = false;
+      });
+      if(searchMeta) searchMeta.textContent = '';
+      if(noResults) noResults.classList.remove('show');
+      return;
+    }
+
+    var visibleCats = 0, visibleItems = 0;
+    allCats.forEach(function(cat){
+      var titleEl = cat.querySelector('.cat-title');
+      var titleText = (titleEl ? titleEl.textContent : '').toLocaleLowerCase('ar');
+      var anyItemMatch = false;
+      cat.querySelectorAll('.cat-items li').forEach(function(li){
+        var match = li.textContent.toLocaleLowerCase('ar').indexOf(q) !== -1;
+        li.classList.toggle('search-hide', !match);
+        if(match){ anyItemMatch = true; visibleItems++; }
+      });
+      var catMatches = anyItemMatch || titleText.indexOf(q) !== -1;
+      cat.classList.toggle('search-hide', !catMatches);
+      if(catMatches){
+        visibleCats++;
+        cat.open = true;
+        if(titleText.indexOf(q) !== -1 && !anyItemMatch){
+          cat.querySelectorAll('.cat-items li').forEach(function(li){ li.classList.remove('search-hide'); });
+        }
+      }
+    });
+
+    if(noResults) noResults.classList.toggle('show', visibleCats === 0);
+    if(searchMeta){
+      if(visibleCats === 0){
+        searchMeta.textContent = '';
+      } else if(currentLang === 'fr'){
+        searchMeta.textContent = visibleItems + ' plat(s) trouvé(s) dans ' + visibleCats + ' catégorie(s)';
+      } else {
+        searchMeta.textContent = 'تم العثور على ' + visibleItems + ' طبقاً في ' + visibleCats + ' قسماً';
+      }
+    }
+  }
+
+  if(searchInput){
+    searchInput.addEventListener('input', runMenuSearch);
+    searchClearBtn.addEventListener('click', function(){
+      searchInput.value = '';
+      runMenuSearch();
+      searchInput.focus();
+    });
+  }
+
+  // ---- PRE-ORDER / BOOKING FORM ----
+  var bookForm = document.getElementById('bookForm');
+  if(bookForm){
+    bookForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = document.getElementById('bkName').value.trim();
+      var phone = document.getElementById('bkPhone').value.trim();
+      var date = document.getElementById('bkDate').value;
+      var time = document.getElementById('bkTime').value;
+      var order = document.getElementById('bkOrder').value.trim();
+
+      if(!name || !phone || !order){
+        bookForm.reportValidity();
+        return;
+      }
+
+      var msg;
+      if(currentLang === 'fr'){
+        msg = 'Bonjour 🌙, je voudrais réserver une commande au restaurant Yémen Al-Saeed.\n\n' +
+          '👤 Nom : ' + name + '\n' +
+          '📞 Téléphone : ' + phone + '\n' +
+          (date ? ('📅 Date : ' + date + '\n') : '') +
+          (time ? ('⏰ Heure : ' + time + '\n') : '') +
+          '🍽 Commande : ' + order;
+      } else {
+        msg = 'السلام عليكم 🌙، أرغب بحجز طلب مسبق من مطعم اليمن السعيد.\n\n' +
+          '👤 الاسم: ' + name + '\n' +
+          '📞 الهاتف: ' + phone + '\n' +
+          (date ? ('📅 التاريخ: ' + date + '\n') : '') +
+          (time ? ('⏰ الوقت: ' + time + '\n') : '') +
+          '🍽 الطلب: ' + order;
+      }
+
+      window.open(WA_BASE + encodeURIComponent(msg), '_blank', 'noopener');
+      var successEl = document.getElementById('bookSuccess');
+      if(successEl) successEl.classList.add('show');
+    });
+  }
+
+  // build frieze dividers
+  var colors = ['var(--emerald)','var(--sapphire)','var(--amber)','var(--gold-light)','var(--maroon)'];
+  ['frieze1','frieze2','frieze3'].forEach(function(id){
+    var el = document.getElementById(id);
+    if(!el) return;
+    for(var i=0;i<22;i++){
+      var span = document.createElement('span');
+      span.style.background = colors[i % colors.length];
+      el.appendChild(span);
+    }
+  });
+
+  // scroll reveal
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var targets = document.querySelectorAll('.reveal');
+  if(reduce || !('IntersectionObserver' in window)){
+    targets.forEach(function(t){ t.classList.add('in-view'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in-view');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:.12});
+    targets.forEach(function(t){ io.observe(t); });
+  }
+
+  // count-up stats
+  var statEls = document.querySelectorAll('.menu-stat b[data-count]');
+  if(statEls.length && !reduce && 'IntersectionObserver' in window){
+    var countIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(!entry.isIntersecting) return;
+        var el = entry.target;
+        var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+        var suffix = el.getAttribute('data-suffix') || '';
+        var start = performance.now();
+        var dur = 1200;
+        function tick(now){
+          var p = Math.min(1, (now - start) / dur);
+          var eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = Math.round(eased * target) + suffix;
+          if(p < 1) requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+        countIO.unobserve(el);
+      });
+    }, {threshold:.5});
+    statEls.forEach(function(el){ countIO.observe(el); });
+  } else {
+    statEls.forEach(function(el){
+      el.textContent = (el.getAttribute('data-count') || '0') + (el.getAttribute('data-suffix') || '');
+    });
+  }
+
+  // subtle hero parallax
+  var hero = document.querySelector('.hero');
+  var heroMark = document.querySelector('.hero-mark');
+  if(hero && heroMark && !reduce && window.matchMedia('(pointer:fine)').matches){
+    hero.addEventListener('mousemove', function(e){
+      var r = hero.getBoundingClientRect();
+      var x = ((e.clientX - r.left) / r.width - .5) * 2;
+      var y = ((e.clientY - r.top) / r.height - .5) * 2;
+      heroMark.style.transform = 'translate(' + (x * -10) + 'px,' + (y * -8) + 'px)';
+    });
+    hero.addEventListener('mouseleave', function(){
+      heroMark.style.transform = 'translate(0,0)';
+    });
+  }
+})();
+</script>
+</body>
+</html>
